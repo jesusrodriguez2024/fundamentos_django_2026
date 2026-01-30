@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block titulo %}Saludo{% endblock %}
+
+{% block contenido %}
+
+    <h1>Hola, {{ nombre }}</h1>
+    ========================================
+    <h3>Template Saludo</h3>
+
+    <ul>
+        {% for m in mensajes %}
+            <li>{{ m }}</li>
+            {% empty %}
+            <p>No hay mensajes en la lista</p>
+        {% endfor %}
+    </ul>
+    ========================================
+    <p>🔍Evaluar nombre</p>
+    {% if nombre|length > 6 %}
+        <p><b>{{ nombre }}:</b> es un nombre largo</p>
+    {% else %}
+        <p><b>{{ nombre }}:</b> es un nombre corto</p>
+    {% endif %}
+
+{% endblock %}
+
