@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     'rutas',
     'tareas',
     'inicio', # practica
+    'cursos',
 ]
 
 MIDDLEWARE = [
